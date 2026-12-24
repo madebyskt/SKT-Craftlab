@@ -20,7 +20,6 @@ body:
     attributes:
       label: Minecraft Edition
       description: Choose your minecraft Edition.
-      placeholder: 'Java or Bedrock'
       options:
         - Minecraft Java
         - Minecraft Bedrock
@@ -32,7 +31,6 @@ body:
     attributes:
       label: Project name
       description: Choose project abbreviation that has the issue.
-      placeholder: 'choose one'
       options:
         - MPP
         - OO
