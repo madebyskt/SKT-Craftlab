@@ -23,7 +23,7 @@ body:
       options:
         - Minecraft Java
         - Minecraft Bedrock
-      validations:
+     validations:
         required: true
         
   - type: dropdown
