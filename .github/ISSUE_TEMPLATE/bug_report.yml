@@ -63,7 +63,7 @@ body:
     attributes:
       label: Error logs
       description: |
-       Copy or upload your game logs into [mc.logs](https://mclo.gs/)
+        Copy or upload your game logs into [mc.logs](https://mclo.gs/)
   - type: checkboxes
     id: acknowledgements
     attributes:
