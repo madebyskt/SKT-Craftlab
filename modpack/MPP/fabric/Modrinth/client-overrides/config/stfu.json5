@@ -1,0 +1,23 @@
+{
+	maxChatHistory: 100,
+	announceAdvancements: true,
+	advancementToasts: true,
+	recipeToasts: false,
+	adminChat: "ENABLED",
+	compactChat: "ONLY_CONSECUTIVE",
+	disableWidgetFade: false,
+	disableFade: false,
+	disableSplash: true,
+	disableLoadingTerrain: false,
+	disableWorldAdvice: false,
+	nightVisionFlicker: false,
+	disableParticles: false,
+	animateTextures: false,
+	renderWeather: true,
+	combineBars: false,
+	deleteToTrash: false,
+	unfocusedVolume: 1.0,
+	renderThreadPriority: 4,
+	serverThreadPriority: 4,
+	ioThreadPriority: 1
+}
