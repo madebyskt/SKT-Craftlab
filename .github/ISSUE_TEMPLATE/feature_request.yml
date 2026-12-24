@@ -1,1 +1,76 @@
+name: test
+description: Report a bug or an issue.
+title: 'bug: '
+labels: ['bug']
+body:
+  - type: markdown
+    attributes:
+      value: |
+        # Opening bug report
 
+        Before Opening a new bug report, please keep the following in mind:
+
+        - **Do not submit a duplicate bug report**: Search for existing bug reports [here](https://github.com/madebyskt/SKT-Craftlab/issues?q=is%3Aissue).
+        - **Report one bug per issue**: Open a separate issue for each bug.
+        - **Use latest version**: Make sure the problem still happen with the latest version.
+  - type: dropdown
+    id: Project
+    attributes:
+      label: Project name
+      description: Choose project initial that has the issue.
+      options:
+        - MPP
+        - OO
+        - BCG
+        - BFL
+        - SG
+        - BDS
+        - PET
+        - DV
+        - FMR
+        - CL
+        - EO
+        - TL
+        - IM
+        - SDG
+        - IGDBOI
+        - YER
+        - OB
+        - IP
+        - BS
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Installed Project version
+      description: Project version you currently installed.
+      placeholder: 'e.g. v1.264.0'
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: Bug description
+      description: |
+        - Describe what happens and what you expected to happen
+        - Add steps to reproduce the bug (Step 1. ... Step 2. ...)
+        - Add images and videos if possible
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Error logs
+      description: |
+      - Copy or upload your game logs into [mc.logs](https://mclo.gs/)
+  - type: checkboxes
+    id: acknowledgements
+    attributes:
+      label: Acknowledgements
+      description: Your bug report will be closed if you don't follow the checklist below.
+      options:
+        - label: I have checked all open and closed bug reports and this is not a duplicate.
+          required: true
+        - label: All requested information has been provided properly.
+          required: true
