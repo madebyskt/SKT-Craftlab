@@ -24,7 +24,7 @@ body:
         - Minecraft Java
         - Minecraft Bedrock
      validations:
-        required: true
+       required: true
         
   - type: dropdown
     id: project
