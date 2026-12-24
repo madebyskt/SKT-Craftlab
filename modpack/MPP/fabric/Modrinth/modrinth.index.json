@@ -1,0 +1,441 @@
+{
+  "game": "minecraft",
+  "formatVersion": 1,
+  "versionId": "1.264.0",
+  "name": "SKT - MPP v1.264.0",
+  "files": [
+    {
+      "path": "resourcepacks/skt-bcg var4 v1.1.zip",
+      "hashes": {
+        "sha1": "08298484648b242a41c3234dbcb727d64b41069b",
+        "sha512": "b2e192b1964169c442ed7b7e617bd103c31e806bcc19fa576ec191aaf966528caf01f1e39c2c8d87754e165a0d06e4c2a7de7dc6d2892099c465df8146f03c1e"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/4q8Hc7i0/versions/3P3slpHm/skt-bcg%20var4%20v1.1.zip"
+      ],
+      "fileSize": 2097736
+    },
+    {
+      "path": "resourcepacks/skt-bcg var3 v1.1.zip",
+      "hashes": {
+        "sha1": "80a84aa7ad5e509faf5a85764cbaeaa7ad43d693",
+        "sha512": "7eb1cb16f61b9d28fffe5a43c2fc5d0e62b997ae7e022c9b268fb527d1dc2effcd1c8c48783ce9f0a7a8015eb964dd44eecf609f4049dcd681e1246faf4cc360"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/4q8Hc7i0/versions/QEXYyQy9/skt-bcg%20var3%20v1.1.zip"
+      ],
+      "fileSize": 2422618
+    },
+    {
+      "path": "resourcepacks/skt-bcg var2 v1.1.zip",
+      "hashes": {
+        "sha1": "c6bbd36c9f92b78b9325096e3ae6adb87a994993",
+        "sha512": "fe2039d76653ba0d94311d15cd72959dacb4222d2f16f0a35b2295b318cbb089042da4f787f37ffd2895a65962a22be1387eed68c31309469b02fa22a3aedced"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/4q8Hc7i0/versions/QUmAOcat/skt-bcg%20var2%20v1.1.zip"
+      ],
+      "fileSize": 2113440
+    },
+    {
+      "path": "resourcepacks/skt-bcg var1 v1.1.zip",
+      "hashes": {
+        "sha1": "5afeaab078c93e71a7ebb88056cf93523561e386",
+        "sha512": "90bfcd38ad61f94114f0ee28813c63659bec7fbb34dea07ee5377af5bb11cfdb923aeab846b31d94783ab7c8a72d4ac503c68803130726acf233943b4474fcc1"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/4q8Hc7i0/versions/VSnLWhJL/skt-bcg%20var1%20v1.1.zip"
+      ],
+      "fileSize": 2098047
+    },
+    {
+      "path": "resourcepacks/skt-bfl v2.1.zip",
+      "hashes": {
+        "sha1": "ffa58d5c6a2c212f6b5a523595855fc9ad26af21",
+        "sha512": "ac9fba6ae9fd309a803a28fd24dd0c059834aab8a07171f6220572ba716aaf4556b16dcaa35a7c78ca8737c05f1bd6f03ff87a50a820eaec73585a1275795149"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/kNBBebkY/versions/npzLSnyj/skt-bfl%20v2.1.zip"
+      ],
+      "fileSize": 473740
+    },
+    {
+      "path": "resourcepacks/skt-sg v1.2.zip",
+      "hashes": {
+        "sha1": "0701c58f32fb5d437de80009ef9f983215ec3b33",
+        "sha512": "e7f5781433dc35aaa7a46feb926da9d057c1c357cd0bd98b5d1f20725ea224e623ecd1c26f4549a7b5df759e8d7bc2e1e29d26970a7ebf345f98a02b236edf49"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/PlIt9vHt/versions/Ew1PEpca/skt-sg%20v1.2.zip"
+      ],
+      "fileSize": 284541
+    },
+    {
+      "path": "resourcepacks/skt-bds var2 v1.0.zip",
+      "hashes": {
+        "sha1": "794ed5482e7689f948b87061938ac698cd32bd45",
+        "sha512": "e9627b13fc325fbbac32d5306197f131328b73d4816b1a90575669f9ef0dcf4bdf72dd5c242180ad7fec11f8344b4a1ae7e914ab78e608d69570ce14205d0746"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/SDUPPWn7/versions/eN6a6sUW/skt-bds%20var2%20v1.0.zip"
+      ],
+      "fileSize": 577210
+    },
+    {
+      "path": "resourcepacks/skt-bds var1 v1.0.zip",
+      "hashes": {
+        "sha1": "55bd48be212bebb0c2469704961fd4952f695830",
+        "sha512": "50c744c5e1cbffc40d495dc33f5b847b2d917fe8baf2b111f7b8d70570c571e396cf040c3197926670a1c6db009524533af13c546b5d3f854e04b29c5d128745"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/SDUPPWn7/versions/Nr9j0hU0/skt-bds%20var1%20v1.0.zip"
+      ],
+      "fileSize": 577580
+    },
+    {
+      "path": "resourcepacks/skt-pet v1.1.zip",
+      "hashes": {
+        "sha1": "88c3d380dd7bdbf05df154ada482ac33e9fe295e",
+        "sha512": "659a06967375dfd8e5eaf14fd1238f5ae26c8f6c3f3bc286408567448ccbc9507bc58f30e50322973b12c6b1031cf3270fbf2d5c205b62074cfbd79acb14292f"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/R6JntT6P/versions/zjTGjaR2/skt-pet%20v1.1.zip"
+      ],
+      "fileSize": 325777
+    },
+    {
+      "path": "resourcepacks/skt-dv v0.1.zip",
+      "hashes": {
+        "sha1": "927a5f7de10e04948411eae390a15b790126a877",
+        "sha512": "1946597a831aa8a2f522fe92eec42cb7078a6d7ca17c7590aa35d4d38a1722880f91603db63acdc8551e809f5d233061521ff2fe86cd0641657464fb21e7fa69"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/KXqIBqWl/versions/Qmkurpr1/skt-dv%20v0.1.zip"
+      ],
+      "fileSize": 2813119
+    },
+    {
+      "path": "resourcepacks/skt-fmr v1.1.zip",
+      "hashes": {
+        "sha1": "eb3fcb8158e77872942dae5205206bc38435f66e",
+        "sha512": "9562f2228418ebdbc65d07bbd6917114f63401f1435193e6943f2190ac24ba09783b09e6d7c9326a1726e4b41a08163614a5dc660f1b0ae042efec11b673c6e0"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/8PZ43bmh/versions/tc6SkIo2/skt-fmr%20v1.1.zip"
+      ],
+      "fileSize": 210447
+    },
+    {
+      "path": "resourcepacks/skt-cl v1.1je.zip",
+      "hashes": {
+        "sha1": "11a535ce2ad5169c06279c16e8781bf6587c6db0",
+        "sha512": "39e0316a7601f01130a2c0401a2de1cb369f7dfb45bcca5919bf3b9d72f867ac0f0d4cb420166c37d314b4b864d70d59dfb73894cb1bec352f24b51ed90cba8f"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/zqN6snHa/versions/Cerx9SwV/skt-cl%20v1.1je.zip"
+      ],
+      "fileSize": 795730
+    },
+    {
+      "path": "resourcepacks/skt-easy ore v1.0.zip",
+      "hashes": {
+        "sha1": "28a7b2385588f2edfa372ede8b84413b322f85d6",
+        "sha512": "77ac698da472c4e3e953baac93735cdc109ededf5c38d5fdd3f9045aac34df5abe87d6e2d5a3cbcef37923dbd0ad15118c4bb884c71452b2ea84340aab19752e"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/Qi7D5YEI/versions/cahg0v59/skt-easy%20ore%20v1.0.zip"
+      ],
+      "fileSize": 674544
+    },
+    {
+      "path": "resourcepacks/skt-tl v2.0.zip",
+      "hashes": {
+        "sha1": "067b13011c1bc32544816b2a3e1c9e31b60d3e22",
+        "sha512": "4ba96ba21693a2c1359e8e85c234bee8d5162d3d0d542e08ba325ec2a6f405cbb1bb46b3cc2805189ff3b685a6d1b26d897b8696b85e68217110592faf3a4538"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/MrHijyYD/versions/3UmP19q0/skt-tl%20v2.0.zip"
+      ],
+      "fileSize": 510903
+    },
+    {
+      "path": "resourcepacks/skt-sdg v1.1.zip",
+      "hashes": {
+        "sha1": "60cdd46259c1fb42c92b402afdf01b1ad69d0e45",
+        "sha512": "6c896cef7f9850c70be549bdc373ac9142f28b77bb186769d19e4c888c23ba4c16fe76ea0166b88682a520703e63534d80fc829256f16d332833f10d657afe5e"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/OM5IjV4a/versions/4OsXzAJp/skt-sdg%20v1.1.zip"
+      ],
+      "fileSize": 575871
+    },
+    {
+      "path": "resourcepacks/skt-yer v1.0.zip",
+      "hashes": {
+        "sha1": "d728c23c123317f199e509b06833ee39bdb1efac",
+        "sha512": "52e367d5351e27e5d323a24f610c7af26fb2c5d170654ac3bccc0c0fabf1e40128370e60d3b428139c464a8d857824d40bcdfb2927591f3445147f23b3483cf7"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/ONUGU2IN/versions/CtnbaFL0/skt-yer%20v1.0.zip"
+      ],
+      "fileSize": 73326
+    },
+    {
+      "path": "resourcepacks/skt-obe v1.0.zip",
+      "hashes": {
+        "sha1": "fe95b1c4782e5b2b472177ac599db20a284ae466",
+        "sha512": "f63381865510a6a0a2b2393ed9f51d41170485d476bfd2cee5b626077cf6f16e09a676320935335f7954a78cf78430f2078fceb81cf7aa0fc9cc98c433d378e1"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/EvGCzuMr/versions/dl0UYmOy/skt-obe%20v1.0.zip"
+      ],
+      "fileSize": 550364
+    },
+    {
+      "path": "resourcepacks/skt-bs v1.0.zip",
+      "hashes": {
+        "sha1": "ca1b00adc301730b78571b4e54f33a2a3094f2d3",
+        "sha512": "b746302d52910657dcfb7fe0072da5942687ab7760884ef0146f2c1d7fe5a06d576b04fd253245ba7eb76ac07dd8e4f974973af290a3eef87ac92b34798d26c6"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/5EGG7kGp/versions/FdbOmjx6/skt-bs%20v1.0.zip"
+      ],
+      "fileSize": 2032410
+    },
+    {
+      "path": "mods/fabric-api-0.170.0+26.4.1.jar",
+      "hashes": {
+        "sha1": "85bfba0287b1a4d69f991082adf805b609ffbb44",
+        "sha512": "578441b06a128316751ee0747384d63dafac2d9af04d512ddce71fca07d23c704e457203760b9e35401e448f59962ad1899cd5edc580e1c207190e3f27c5baa9"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/P7dR8mSH/versions/ePTbzLyF/fabric-api-0.170.0%2B26.4.1.jar"
+      ],
+      "fileSize": 1846790
+    },
+    {
+      "path": "mods/sodium-fabric-0.9.4+mc26.4.jar",
+      "hashes": {
+        "sha1": "db5d21e783f2cf8d8beaaca2e4e41acf39368463",
+        "sha512": "e4dea8840af5397584f0b665b6acc551ce0170e41f47428b11f18755269203c7ab3133d89e171ea28af14dfdad279e328252246e7d1d137315e258df6cb3f391"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/AANobbMI/versions/Q5eO2uNw/sodium-fabric-0.9.4%2Bmc26.4.jar"
+      ],
+      "fileSize": 2228088
+    },
+    {
+      "path": "mods/BadOptimizations-3.0.2-26.1-4.jar",
+      "hashes": {
+        "sha1": "074b20e416206e11713fd98ede0e770bf3530146",
+        "sha512": "717e0f5c2ff2cad37a796c08e3907e47ffb0ee936570bab5999a8b24e12c44323d00281c6070c0f363ebcdebd71627549fe80cf148e803669c78626409a30dc0"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/g96Z4WVZ/versions/Yvs8Kmgr/BadOptimizations-3.0.2-26.1-4.jar"
+      ],
+      "fileSize": 75769
+    },
+    {
+      "path": "mods/bbe-fabric-1.4.1+mc26.4.jar",
+      "hashes": {
+        "sha1": "fdd3558ec707b0a697d5e540790c5d567ae0b869",
+        "sha512": "522129eae30d7c5b3be1b6ca3e32b9bb50c19a6c2e2fc5ab216e985790b11bf372942512cd575b40815fef64d1fd9f183a256c3adf2195cecdcdea0b5192ac72"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/ONZm0H7Y/versions/nbakCsaz/bbe-fabric-1.4.1%2Bmc26.4.jar"
+      ],
+      "fileSize": 207969
+    },
+    {
+      "path": "mods/entityculling-fabric-1.12.3-mc26.4.jar",
+      "hashes": {
+        "sha1": "e4125a71ac38e06a85d3bef9e2dc0f18558dbebb",
+        "sha512": "5daf2bded02d9c6648bea87febe9d2d5a870b66c36057543126bfb16efe10201ade14fd86a0627c4216f080c2f1cee405217205595d0cba51ef593e5de39d44f"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/NNAgCjsB/versions/kPeEL9g4/entityculling-fabric-1.12.3-mc26.4.jar"
+      ],
+      "fileSize": 1525850
+    },
+    {
+      "path": "mods/ferritecore-9.0.0-fabric.jar",
+      "hashes": {
+        "sha1": "eac76ff0f3753422c61b2c44487d0d195d88d4bc",
+        "sha512": "d81fa97e11784c19d42f89c2f433831d007603dd7193cee45fa177e4a6a9c52b384b198586e04a0f7f63cd996fed713322578bde9a8db57e1188854ae5cbe584"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/uXXizFIs/versions/d5ddUdiB/ferritecore-9.0.0-fabric.jar"
+      ],
+      "fileSize": 72677
+    },
+    {
+      "path": "mods/ImmediatelyFast-Fabric-1.18.0+26.4.jar",
+      "hashes": {
+        "sha1": "36d1c9a9efe160e0df613127f373d9b47af2b72d",
+        "sha512": "b17df2327e6053c9568cbee7bcd0f283b93f9520ebc70b5cfcd1499261ef8253d6216d932b1a288b561b2809c35804688df7f6948dae16f55a733d0b8be9895f"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/5ZwdcRci/versions/VMPIPJjH/ImmediatelyFast-Fabric-1.18.0%2B26.4.jar"
+      ],
+      "fileSize": 105392
+    },
+    {
+      "path": "mods/lithium-fabric-0.27.1+mc26.4.jar",
+      "hashes": {
+        "sha1": "990e22075068ae96cbf3c2f4400fd8e1fc893f64",
+        "sha512": "fa48f8b2626f7186eb8764dd29e946f489e0b158696e69e1626a204b0036d1d95964f50f774ab18097ed4b71ffeafd6b9d1b1fb8ca10eaa1eec10d1ca2b2599a"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/gvQqBUqZ/versions/8yeb3Imo/lithium-fabric-0.27.1%2Bmc26.4.jar"
+      ],
+      "fileSize": 926695
+    },
+    {
+      "path": "mods/modernfix-5.27.21-build.3.jar",
+      "hashes": {
+        "sha1": "0cb1d5618e10a5d39e1676effec351500b78278c",
+        "sha512": "f56abbd1b2e5c3a1936862e37e7ee6fc6b649b34ffb3c48e269b982164a7b76f8a44aec758e4381943cff17b841b80805a0d8566d908b13afbfc2b90e86ecf00"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/TjSm1wrD/versions/TUEDNfZl/modernfix-5.27.21-build.3.jar"
+      ],
+      "fileSize": 1180444
+    },
+    {
+      "path": "mods/modmenu-22.0.0-rc.3.jar",
+      "hashes": {
+        "sha1": "631068e0ecc6f3f5a012dbb0f05ffcbf47bc7dd6",
+        "sha512": "98e752119c77a9bc2ff455edfff0c011ca7de94f3fc3121fb9cd397addb920d5d5196b64cd2d37f9ee87df4fa59a515b80ae58b7aa1a97e63554ce49b36e9db3"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/mOgUt4GM/versions/YGfRZrvk/modmenu-22.0.0-rc.3.jar"
+      ],
+      "fileSize": 897775
+    },
+    {
+      "path": "mods/placeholder-api-3.3.0+26.4.jar",
+      "hashes": {
+        "sha1": "3abf549cfd0886e80ba4956faa4e04fa1ff09b28",
+        "sha512": "092b762b504baa51fa16a570571614574a496f689a6b7843b8081a41f558218d33b2ac9b0b46a8d281caa7040643b1d1899c796e6cb058055c50db00cfb83400"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/eXts2L7r/versions/JQNA7QrS/placeholder-api-3.3.0%2B26.4.jar"
+      ],
+      "fileSize": 256414
+    },
+    {
+      "path": "mods/Moonrise-Fabric-1.3.0+359e7c2.jar",
+      "hashes": {
+        "sha1": "fc3428c358cc56bbfb73acb36fcc7315c1d0f3d2",
+        "sha512": "c8526dd83a244455f854d1bc62b52b093a75bb771b63c0f8c64c9faa92e127523c44fe0f2a6f6c2e24915358c4025b3ad3569685d26a058a342a92f2464b4fb7"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/KOHu7RCS/versions/pvg09bRV/Moonrise-Fabric-1.3.0%2B359e7c2.jar"
+      ],
+      "fileSize": 9790300
+    },
+    {
+      "path": "mods/moreculling-fabric-26.4-1.10.0-beta.1.jar",
+      "hashes": {
+        "sha1": "6bce94a64fdc7970b93647b313386b4db6375b06",
+        "sha512": "24fb0eb25b3fba3c1115e90e03c2cb324793503854331ae5c4cdc86745191d3d7122d7585c9cbe2fc736d114b1abfc909017754b85208dd7e4416ffad3e6557c"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/51shyZVL/versions/cBIRPdu5/moreculling-fabric-26.4-1.10.0-beta.1.jar"
+      ],
+      "fileSize": 297068
+    },
+    {
+      "path": "mods/cloth-config-fabric-26.4.173.jar",
+      "hashes": {
+        "sha1": "44656f1ca921a2847c18b8e4ae09cd5f6372b4c3",
+        "sha512": "8531e02454f7385ed74e94045ec4e67752d229d28e6486c0b4a51b37a2acb61394427fef2613772212f0fbdb8b10d5822fc96d8c7d7ca72cffee3f9f46a6c4a1"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/9s6osm5g/versions/FFM7lJli/cloth-config-fabric-26.4.173.jar"
+      ],
+      "fileSize": 1134145
+    },
+    {
+      "path": "mods/no-telemetry-1.10.0.jar",
+      "hashes": {
+        "sha1": "3d52342f5825d01dda6661ef7116cdbacbe49746",
+        "sha512": "a123e59ee7cb9de88669de06d56f5313cc60ee5ec80b0cc407ca0cff3b54b81255fba65e615fa7a33142b8030868e0c2a4cf9bdeadda7b3c593d707eff45576d"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/hg77g4Pw/versions/cBEkQM9c/no-telemetry-1.10.0.jar"
+      ],
+      "fileSize": 96316
+    },
+    {
+      "path": "mods/podium-fabric-1.1.1.jar",
+      "hashes": {
+        "sha1": "a9cb4b21fb2b27faf9a5106c3a6bfb60ab1a4b03",
+        "sha512": "e9714a77f4ee905e8fbd1a16f57518695d189aea9cd4a63a82ae0a9bf32b62f3819c1afff76d586c51180aea176748af2996473aabf65e6964bf8680e7184a90"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/fW8woQj4/versions/o4PU2cOG/podium-fabric-1.1.1.jar"
+      ],
+      "fileSize": 17768
+    },
+    {
+      "path": "mods/reeses-sodium-options-fabric-2.2.9+mc26.4.jar",
+      "hashes": {
+        "sha1": "af5df61c3ae066e1979f6f60b1acd3686d021c6f",
+        "sha512": "498a89b4135723721b315533414d7bf2518b11466752e95a4889af06212a80ffeda4d2eca2ccd5105221d5592ae2892d300b4d13f8ea1dfdc7bc9569a58294df"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/Bh37bMuy/versions/Yswi3f0r/reeses-sodium-options-fabric-2.2.9%2Bmc26.4.jar"
+      ],
+      "fileSize": 251176
+    },
+    {
+      "path": "mods/sciophobia-2.0.2+26.3-fabric.jar",
+      "hashes": {
+        "sha1": "69b8f3eba5d91659b1e1faeba1a898aaecf51455",
+        "sha512": "dd9380b3486f5084c6f9ac1cc7eedf0c2ecbe56cbf7c77964cbcfd0e4fc616a09e6b4d655ffb2af95442a39152dfe0465bbec4a47b77bf8c8dce1e300d2ad958"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/UlfKEvQE/versions/NPhooHoA/sciophobia-2.0.2%2B26.3-fabric.jar"
+      ],
+      "fileSize": 303055
+    },
+    {
+      "path": "mods/sodium-extra-fabric-0.9.10+mc26.4.1.jar",
+      "hashes": {
+        "sha1": "1cea8228f15d83980513ec838bad65ca911cd4d0",
+        "sha512": "dadfdc81397fdf105a86660021f61a0c61fa92b3ffca4353926326a963be73ca28c4315348ccfab95653235596d16b29f42912a74035bf4c109dab4f686c93cc"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/PtjYWJkn/versions/tYzJ2H4y/sodium-extra-fabric-0.9.10%2Bmc26.4.1.jar"
+      ],
+      "fileSize": 549467
+    },
+    {
+      "path": "mods/Stfu-2.9.1-26.4.jar",
+      "hashes": {
+        "sha1": "7611da5baee0eeb3d32e73e4aea2f7ca2d6e2bed",
+        "sha512": "168908f46118d5ed6eba36f612d43d3a79b67914f69bb7b91b633c92e3f940e20e7aa2fb2dbb725734f2b845679a6775a8d97b389d6e4ff6ed20b44d50bcf6f7"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/Rg9WdvvR/versions/hP2nTOhY/Stfu-2.9.1-26.4.jar"
+      ],
+      "fileSize": 102964
+    },
+    {
+      "path": "mods/yet_another_config_lib_v3-3.9.12+26.4-fabric.jar",
+      "hashes": {
+        "sha1": "3b4039c9b0616a9d37b8fd3bcc3627566d82a995",
+        "sha512": "f2e93bae197fcdc392d6a1f85e72b1d99f95292931cd453c1194e177330f74423f38e19b8440c9dfcf344402517612c7ba462542ddbfe29cb3026a7e1b423675"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/1eAoo2KR/versions/f3Fh91cl/yet_another_config_lib_v3-3.9.12%2B26.4-fabric.jar"
+      ],
+      "fileSize": 1127546
+    }
+  ],
+  "dependencies": {
+    "minecraft": "26.4.1",
+    "fabric-loader": "0.20.1"
+  }
+}
