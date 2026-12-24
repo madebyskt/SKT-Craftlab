@@ -9,17 +9,18 @@ body:
       value: |
         # Opening bug report
 
-        Before Opening a new bug report, please keep the following in mind:
+        Before opening a new bug report, please keep the following in mind:
 
         - **Do not submit a duplicate bug report**: Search for existing bug reports [here](https://github.com/madebyskt/SKT-Craftlab/issues?q=is%3Aissue).
         - **Report one bug per issue**: Open a separate issue for each bug.
-        - **Use latest version**: Make sure the problem still happen with the latest version.
+        - **Use the latest version**: Make sure the problem still happen with the latest version.
 
   - type: dropdown
     id: editon
     attributes:
       label: Minecraft Edition
       description: Choose your minecraft Edition.
+      placeholder: 'Java or Bedrock'
       options:
         - Minecraft Java
         - Minecraft Bedrock
@@ -31,6 +32,7 @@ body:
     attributes:
       label: Project name
       description: Choose project abbreviation that has the issue.
+      placeholder: 'choose one'
       options:
         - MPP
         - OO
@@ -57,7 +59,7 @@ body:
   - type: input
     id: version
     attributes:
-      label: Installed Project version
+      label: Installed project version
       description: Project version you currently installed.
       placeholder: 'e.g. v1.264.0'
     validations:
@@ -77,7 +79,7 @@ body:
   - type: textarea
     id: logs
     attributes:
-      label: Error logs
+      label: Error logs (Optional)
       description: |
          Copy or upload your game logs into [mclo.gs](https://mclo.gs/).
 
