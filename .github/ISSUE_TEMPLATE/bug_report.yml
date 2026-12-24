@@ -16,10 +16,21 @@ body:
         - **Use latest version**: Make sure the problem still happen with the latest version.
 
   - type: dropdown
-    id: Project
+    id: editon
+    attributes:
+      label: Minecraft Edition
+      description: Choose your minecraft Edition.
+      options:
+        - Minecraft Java
+        - Minecraft Bedrock
+      validations:
+        required: true
+        
+  - type: dropdown
+    id: project
     attributes:
       label: Project name
-      description: Choose project initial that has the issue.
+      description: Choose project abbreviation that has the issue.
       options:
         - MPP
         - OO
@@ -68,7 +79,7 @@ body:
     attributes:
       label: Error logs
       description: |
-        Copy or upload your game logs into [mclo.gs](https://mclo.gs/).
+         Copy or upload your game logs into [mclo.gs](https://mclo.gs/).
 
   - type: checkboxes
     id: acknowledgements
@@ -80,4 +91,3 @@ body:
           required: true
         - label: All requested information has been provided properly.
           required: true
-          
