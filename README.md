@@ -1,2 +1,2 @@
 # SKT-Craftlab
-Issue tracker for all my project.
+Issue tracker for all my minecraft project.
