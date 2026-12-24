@@ -1,4 +1,3 @@
-
 name: Bug Report
 description: Report a bug or an issue.
 title: 'bug: '
@@ -8,19 +7,19 @@ body:
   - type: markdown
     attributes:
       value: |
-        # Opening a bug report
+        # Opening bug report
 
-        Before opening a new bug report, please keep the following in mind:
+        Before Opening a new bug report, please keep the following in mind:
 
-        - **Do not submit a duplicate bug report:** Search for existing bug reports [here](https://github.com/madebyskt/SKT-Craftlab/issues?q=is%3Aissue).
-        - **Report one bug per issue:** Open a separate issue for each bug.
-        - **Use the latest version:** Make sure the problem still occurs with the latest available version.
+        - **Do not submit a duplicate bug report**: Search for existing bug reports [here](https://github.com/madebyskt/SKT-Craftlab/issues?q=is%3Aissue).
+        - **Report one bug per issue**: Open a separate issue for each bug.
+        - **Use latest version**: Make sure the problem still happen with the latest version.
 
   - type: dropdown
-    id: project
+    id: Project
     attributes:
       label: Project name
-      description: Choose the project abbreviation that has the issue.
+      description: Choose project initial that has the issue.
       options:
         - MPP
         - OO
@@ -43,12 +42,12 @@ body:
         - BS
     validations:
       required: true
-
+ 
   - type: input
     id: version
     attributes:
-      label: Installed project version
-      description: Enter the version of the project you currently have installed.
+      label: Installed Project version
+      description: Project version you currently installed.
       placeholder: 'e.g. v1.264.0'
     validations:
       required: true
@@ -58,29 +57,27 @@ body:
     attributes:
       label: Bug description
       description: |
-        - Describe what happens and what you expected to happen.
-        - Include steps to reproduce the bug (Step 1, Step 2, etc.).
-        - Attach screenshots or videos if possible.
+        - Describe what happens and what you expected to happen
+        - Add steps to reproduce the bug (Step 1. ... Step 2. ...)
+        - Add images and videos if possible
     validations:
       required: true
-
+ 
   - type: textarea
     id: logs
     attributes:
-      label: Error logs (Optional)
+      label: Error logs
       description: |
-        Copy or upload your game logs to [mclo.gs](https://mclo.gs/).
-    validations:
-      required: false
+        Copy or upload your game logs into [mclo.gs](https://mclo.gs/).
 
   - type: checkboxes
     id: acknowledgements
     attributes:
       label: Acknowledgements
-      description: Your bug report may be closed if you don't follow the checklist below.
+      description: Your bug report will be closed if you don't follow the checklist below.
       options:
-        - label: I have checked existing open and closed bug reports, and this is not a duplicate.
+        - label: I have checked all open and closed bug reports and this is not a duplicate.
           required: true
-        - label: I have provided all the requested information.
+        - label: All requested information has been provided properly.
           required: true
           
